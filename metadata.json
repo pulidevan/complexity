@@ -1,0 +1,5 @@
+{
+  "name": "Complexity",
+  "description": "A Perplexity-inspired AI search engine powered by Google Gemini, featuring real-time web grounding, model switching, and citations.",
+  "requestFramePermissions": []
+}
